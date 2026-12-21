@@ -1,0 +1,349 @@
+2026-12-18 05:00:00 INFO com.railops.AppContext - Starting RailOps (simulator mode)
+2026-12-18 05:03:45 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 05:05:09 INFO com.railops.service.DepartureBoardService - DELAY EC 175 +3min
+2026-12-18 05:06:38 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 05:08:22 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +1min
+2026-12-18 05:12:59 INFO com.railops.service.DepartureBoardService - DELAY RE 1 +20min
+2026-12-18 05:12:59 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT RE 1 to Potsdam Hbf: approx. 20 min late
+2026-12-18 05:19:21 WARNING com.railops.service.DepartureBoardService - CANCEL ICE 371
+2026-12-18 05:19:21 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 371 to Hamburg Hbf is cancelled
+2026-12-18 05:25:16 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +1min
+2026-12-18 05:31:01 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T2, retrying
+2026-12-18 05:36:37 INFO com.railops.service.DepartureBoardService - DELAY ICE 1511 +11min
+2026-12-18 05:36:37 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1511 to Frankfurt (Main) Hbf: approx. 11 min late
+2026-12-18 05:39:09 INFO com.railops.service.DepartureBoardService - DELAY RE 1 +1min
+2026-12-18 05:40:58 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +1min
+2026-12-18 05:43:43 INFO com.railops.service.DepartureBoardService - DELAY EC 175 +10min
+2026-12-18 05:43:43 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT EC 175 to Dresden Hbf: approx. 10 min late
+2026-12-18 05:48:41 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +2min
+2026-12-18 05:51:13 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE ICE 597 -> 10
+2026-12-18 05:56:41 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +4min
+2026-12-18 06:02:52 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 06:07:26 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +18min
+2026-12-18 06:07:26 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT IC 2241 to Köln Hbf: approx. 18 min late
+2026-12-18 06:12:01 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +10min
+2026-12-18 06:12:01 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT RE 5 to Rostock Hbf: approx. 10 min late
+2026-12-18 06:17:54 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE RB 23 -> 11
+2026-12-18 06:24:49 INFO com.railops.service.DepartureBoardService - DELAY ICE 849 +11min
+2026-12-18 06:24:49 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 849 to Hamburg Hbf: approx. 11 min late
+2026-12-18 06:26:24 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T4, retrying
+2026-12-18 06:33:20 WARNING com.railops.service.DepartureBoardService - CANCEL ICE 1007
+2026-12-18 06:33:20 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1007 to München Hbf is cancelled
+2026-12-18 06:40:19 INFO com.railops.service.DepartureBoardService - DELAY RE 1 +8min
+2026-12-18 06:45:07 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +7min
+2026-12-18 06:46:18 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 06:52:30 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +10min
+2026-12-18 06:52:30 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1007 to München Hbf: approx. 10 min late
+2026-12-18 06:54:36 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE IC 2241 -> 16
+2026-12-18 06:56:17 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +2min
+2026-12-18 06:58:27 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T3, retrying
+2026-12-18 07:02:59 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 07:07:13 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 07:09:43 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +1min
+2026-12-18 07:15:44 INFO com.railops.service.DepartureBoardService - DELAY ICE 1511 +1min
+2026-12-18 07:21:17 INFO com.railops.service.DepartureBoardService - DELAY RE 1 +21min
+2026-12-18 07:21:17 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT RE 1 to Potsdam Hbf: approx. 21 min late
+2026-12-18 07:28:10 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T1, retrying
+2026-12-18 07:33:03 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 07:39:51 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE IC 2241 -> 13
+2026-12-18 07:44:12 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +1min
+2026-12-18 07:45:46 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 07:47:42 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +1min
+2026-12-18 07:49:59 INFO com.railops.service.DepartureBoardService - DELAY ICE 371 +6min
+2026-12-18 07:51:35 SEVERE com.railops.repository.JdbcDepartureRepository - DataAccessException: update failed: Connection is broken
+2026-12-18 07:53:51 WARNING com.railops.service.DepartureBoardService - CANCEL ICE 371
+2026-12-18 07:53:51 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 371 to Hamburg Hbf is cancelled
+2026-12-18 07:59:59 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +13min
+2026-12-18 07:59:59 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 597 to München Hbf: approx. 13 min late
+2026-12-18 08:04:57 INFO com.railops.service.DepartureBoardService - DELAY ICE 1511 +1min
+2026-12-18 08:08:52 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE ICE 849 -> 6
+2026-12-18 08:14:16 INFO com.railops.service.DepartureBoardService - DELAY ICE 371 +5min
+2026-12-18 08:16:31 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE RE 7 -> 10
+2026-12-18 08:23:00 SEVERE com.railops.repository.JdbcDepartureRepository - DataAccessException: update failed: Connection is broken
+2026-12-18 08:26:13 INFO com.railops.service.DepartureBoardService - DELAY RE 7 +3min
+2026-12-18 08:29:07 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +2min
+2026-12-18 08:32:01 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +9min
+2026-12-18 08:34:40 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T2, retrying
+2026-12-18 08:37:22 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +1min
+2026-12-18 08:38:36 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE ICE 849 -> 7
+2026-12-18 08:45:30 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +11min
+2026-12-18 08:45:30 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT IC 2241 to Köln Hbf: approx. 11 min late
+2026-12-18 08:49:28 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 08:52:20 INFO com.railops.service.DepartureBoardService - DELAY ICE 849 +2min
+2026-12-18 08:57:27 WARNING com.railops.service.DepartureBoardService - CANCEL RE 7
+2026-12-18 08:57:27 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT RE 7 to Dessau Hbf is cancelled
+2026-12-18 08:58:27 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +11min
+2026-12-18 08:58:27 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT RE 5 to Rostock Hbf: approx. 11 min late
+2026-12-18 09:00:10 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T4, retrying
+2026-12-18 09:02:52 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +10min
+2026-12-18 09:02:52 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 597 to München Hbf: approx. 10 min late
+2026-12-18 09:06:42 INFO com.railops.service.DepartureBoardService - DELAY ICE 371 +8min
+2026-12-18 09:11:39 INFO com.railops.service.DepartureBoardService - DELAY ICE 371 +9min
+2026-12-18 09:14:06 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 09:20:08 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 09:22:22 INFO com.railops.service.DepartureBoardService - DELAY RE 1 +4min
+2026-12-18 09:26:21 INFO com.railops.service.DepartureBoardService - DELAY RE 1 +1min
+2026-12-18 09:32:53 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +1min
+2026-12-18 09:35:32 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T3, retrying
+2026-12-18 09:38:20 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +6min
+2026-12-18 09:41:32 INFO com.railops.service.DepartureBoardService - DELAY S 7 +1min
+2026-12-18 09:45:33 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 09:50:57 INFO com.railops.service.DepartureBoardService - DELAY ICE 371 +4min
+2026-12-18 09:56:29 INFO com.railops.service.DepartureBoardService - DELAY ICE 849 +14min
+2026-12-18 09:56:29 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 849 to Hamburg Hbf: approx. 14 min late
+2026-12-18 09:59:02 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +1min
+2026-12-18 10:01:14 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +5min
+2026-12-18 10:05:00 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE EC 175 -> 16
+2026-12-18 10:06:54 SEVERE com.railops.repository.JdbcDepartureRepository - DataAccessException: update failed: Connection is broken
+2026-12-18 10:09:31 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +4min
+2026-12-18 10:15:18 INFO com.railops.service.DepartureBoardService - DELAY RE 7 +1min
+2026-12-18 10:19:04 INFO com.railops.service.DepartureBoardService - DELAY ICE 849 +5min
+2026-12-18 10:25:58 INFO com.railops.service.DepartureBoardService - DELAY ICE 849 +11min
+2026-12-18 10:25:58 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 849 to Hamburg Hbf: approx. 11 min late
+2026-12-18 10:31:17 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 10:34:29 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 10:37:12 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T1, retrying
+2026-12-18 10:41:32 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +1min
+2026-12-18 10:43:09 INFO com.railops.service.DepartureBoardService - DELAY ICE 1511 +1min
+2026-12-18 10:45:28 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 10:49:35 INFO com.railops.service.DepartureBoardService - DELAY RE 7 +23min
+2026-12-18 10:49:35 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT RE 7 to Dessau Hbf: approx. 23 min late
+2026-12-18 10:52:27 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE ICE 597 -> 16
+2026-12-18 10:54:50 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 10:57:12 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE ICE 371 -> 13
+2026-12-18 11:01:05 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +1min
+2026-12-18 11:05:12 INFO com.railops.service.DepartureBoardService - DELAY RE 1 +4min
+2026-12-18 11:06:21 INFO com.railops.service.DepartureBoardService - DELAY EC 175 +2min
+2026-12-18 11:07:53 INFO com.railops.service.DepartureBoardService - DELAY ICE 371 +1min
+2026-12-18 11:09:46 INFO com.railops.service.DepartureBoardService - DELAY ICE 1511 +16min
+2026-12-18 11:09:46 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1511 to Frankfurt (Main) Hbf: approx. 16 min late
+2026-12-18 11:12:18 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +3min
+2026-12-18 11:19:04 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T2, retrying
+2026-12-18 11:24:38 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 11:31:36 INFO com.railops.service.DepartureBoardService - DELAY ICE 1511 +11min
+2026-12-18 11:31:36 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1511 to Frankfurt (Main) Hbf: approx. 11 min late
+2026-12-18 11:34:09 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +19min
+2026-12-18 11:34:09 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1007 to München Hbf: approx. 19 min late
+2026-12-18 11:40:33 INFO com.railops.service.DepartureBoardService - DELAY ICE 1511 +6min
+2026-12-18 11:43:26 INFO com.railops.service.DepartureBoardService - DELAY RE 7 +4min
+2026-12-18 11:47:19 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 11:50:36 WARNING com.railops.service.DepartureBoardService - CANCEL ICE 1007
+2026-12-18 11:50:36 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1007 to München Hbf is cancelled
+2026-12-18 11:53:38 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 11:56:52 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +2min
+2026-12-18 12:00:28 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +4min
+2026-12-18 12:07:12 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +1min
+2026-12-18 12:10:20 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +4min
+2026-12-18 12:12:57 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +4min
+2026-12-18 12:19:34 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T4, retrying
+2026-12-18 12:25:13 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T3, retrying
+2026-12-18 12:32:05 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +1min
+2026-12-18 12:38:30 INFO com.railops.service.DepartureBoardService - DELAY ICE 371 +28min
+2026-12-18 12:38:30 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 371 to Hamburg Hbf: approx. 28 min late
+2026-12-18 12:40:36 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +14min
+2026-12-18 12:40:36 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT RE 5 to Rostock Hbf: approx. 14 min late
+2026-12-18 12:45:16 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +12min
+2026-12-18 12:45:16 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1007 to München Hbf: approx. 12 min late
+2026-12-18 12:50:35 WARNING com.railops.service.DepartureBoardService - CANCEL ICE 1511
+2026-12-18 12:50:35 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1511 to Frankfurt (Main) Hbf is cancelled
+2026-12-18 12:53:39 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE ICE 1007 -> 6
+2026-12-18 12:55:59 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +3min
+2026-12-18 12:59:47 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 13:02:52 INFO com.railops.service.DepartureBoardService - DELAY RE 7 +1min
+2026-12-18 13:05:25 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +4min
+2026-12-18 13:10:42 WARNING com.railops.service.DepartureBoardService - CANCEL ICE 597
+2026-12-18 13:10:42 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 597 to München Hbf is cancelled
+2026-12-18 13:11:44 INFO com.railops.service.DepartureBoardService - DELAY RB 23 +1min
+2026-12-18 13:17:44 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +2min
+2026-12-18 13:20:43 INFO com.railops.service.DepartureBoardService - DELAY ICE 371 +13min
+2026-12-18 13:20:43 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 371 to Hamburg Hbf: approx. 13 min late
+2026-12-18 13:23:02 WARNING com.railops.service.DepartureBoardService - CANCEL RE 5
+2026-12-18 13:23:02 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT RE 5 to Rostock Hbf is cancelled
+2026-12-18 13:29:07 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +29min
+2026-12-18 13:29:07 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT IC 2241 to Köln Hbf: approx. 29 min late
+2026-12-18 13:31:23 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +1min
+2026-12-18 13:36:45 WARNING com.railops.service.DepartureBoardService - CANCEL RE 5
+2026-12-18 13:36:45 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT RE 5 to Rostock Hbf is cancelled
+2026-12-18 13:42:03 INFO com.railops.service.DepartureBoardService - DELAY EC 175 +4min
+2026-12-18 13:43:11 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T2, retrying
+2026-12-18 13:44:54 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +3min
+2026-12-18 13:46:47 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +1min
+2026-12-18 13:47:56 WARNING com.railops.service.DepartureBoardService - CANCEL RE 5
+2026-12-18 13:47:56 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT RE 5 to Rostock Hbf is cancelled
+2026-12-18 13:53:06 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +1min
+2026-12-18 13:58:23 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 14:03:52 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +2min
+2026-12-18 14:05:30 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T2, retrying
+2026-12-18 14:08:28 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE ICE 371 -> 16
+2026-12-18 14:12:43 INFO com.railops.service.DepartureBoardService - DELAY RE 7 +2min
+2026-12-18 14:14:06 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +1min
+2026-12-18 14:16:21 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +8min
+2026-12-18 14:22:39 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +1min
+2026-12-18 14:25:56 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 14:28:47 WARNING com.railops.service.DepartureBoardService - CANCEL ICE 1511
+2026-12-18 14:28:47 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1511 to Frankfurt (Main) Hbf is cancelled
+2026-12-18 14:34:11 INFO com.railops.service.DepartureBoardService - DELAY ICE 849 +10min
+2026-12-18 14:34:11 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 849 to Hamburg Hbf: approx. 10 min late
+2026-12-18 14:39:52 INFO com.railops.service.DepartureBoardService - DELAY ICE 371 +19min
+2026-12-18 14:39:52 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 371 to Hamburg Hbf: approx. 19 min late
+2026-12-18 14:41:00 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +4min
+2026-12-18 14:45:50 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 14:48:37 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +9min
+2026-12-18 14:51:51 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 14:58:14 INFO com.railops.service.DepartureBoardService - DELAY RE 7 +8min
+2026-12-18 15:01:12 INFO com.railops.service.DepartureBoardService - DELAY RE 7 +3min
+2026-12-18 15:03:33 INFO com.railops.service.DepartureBoardService - DELAY ICE 849 +4min
+2026-12-18 15:07:07 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE IC 2241 -> 13
+2026-12-18 15:10:48 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +2min
+2026-12-18 15:14:41 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T2, retrying
+2026-12-18 15:15:47 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 15:19:57 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +14min
+2026-12-18 15:19:57 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT IC 2241 to Köln Hbf: approx. 14 min late
+2026-12-18 15:21:36 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +2min
+2026-12-18 15:23:00 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +7min
+2026-12-18 15:29:25 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 15:32:41 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +10min
+2026-12-18 15:32:41 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT IC 2241 to Köln Hbf: approx. 10 min late
+2026-12-18 15:37:20 SEVERE com.railops.repository.JdbcDepartureRepository - DataAccessException: update failed: Connection is broken
+2026-12-18 15:43:43 INFO com.railops.service.DepartureBoardService - DELAY RE 7 +5min
+2026-12-18 15:46:27 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE ICE 1007 -> 14
+2026-12-18 15:51:17 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +14min
+2026-12-18 15:51:17 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 597 to München Hbf: approx. 14 min late
+2026-12-18 15:56:25 INFO com.railops.service.DepartureBoardService - DELAY ICE 371 +1min
+2026-12-18 16:01:26 INFO com.railops.service.DepartureBoardService - DELAY ICE 1511 +2min
+2026-12-18 16:08:00 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +2min
+2026-12-18 16:13:45 WARNING com.railops.service.DepartureBoardService - CANCEL ICE 597
+2026-12-18 16:13:45 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 597 to München Hbf is cancelled
+2026-12-18 16:20:14 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +16min
+2026-12-18 16:20:14 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 597 to München Hbf: approx. 16 min late
+2026-12-18 16:25:28 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +2min
+2026-12-18 16:30:18 INFO com.railops.service.DepartureBoardService - DELAY RE 1 +1min
+2026-12-18 16:32:47 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +1min
+2026-12-18 16:35:59 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T1, retrying
+2026-12-18 16:40:30 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +1min
+2026-12-18 16:43:48 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +2min
+2026-12-18 16:47:52 INFO com.railops.service.DepartureBoardService - DELAY ICE 849 +6min
+2026-12-18 16:50:42 INFO com.railops.service.DepartureBoardService - DELAY RE 7 +3min
+2026-12-18 16:57:12 INFO com.railops.service.DepartureBoardService - DELAY ICE 371 +13min
+2026-12-18 16:57:12 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 371 to Hamburg Hbf: approx. 13 min late
+2026-12-18 16:58:23 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +10min
+2026-12-18 16:58:23 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT IC 2241 to Köln Hbf: approx. 10 min late
+2026-12-18 17:03:25 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 17:05:02 INFO com.railops.service.DepartureBoardService - DELAY ICE 371 +12min
+2026-12-18 17:05:02 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 371 to Hamburg Hbf: approx. 12 min late
+2026-12-18 17:10:01 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 17:11:56 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +25min
+2026-12-18 17:11:56 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 597 to München Hbf: approx. 25 min late
+2026-12-18 17:13:51 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 17:20:22 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T1, retrying
+2026-12-18 17:26:04 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE ICE 1007 -> 5
+2026-12-18 17:29:03 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +8min
+2026-12-18 17:31:08 WARNING com.railops.service.DepartureBoardService - CANCEL EC 175
+2026-12-18 17:31:08 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT EC 175 to Dresden Hbf is cancelled
+2026-12-18 17:35:51 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE ICE 597 -> 3
+2026-12-18 17:39:24 INFO com.railops.service.DepartureBoardService - DELAY RE 1 +3min
+2026-12-18 17:42:18 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE ICE 1007 -> 10
+2026-12-18 17:47:13 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +12min
+2026-12-18 17:47:13 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT IC 2241 to Köln Hbf: approx. 12 min late
+2026-12-18 17:50:17 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +1min
+2026-12-18 17:54:47 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE ICE 1511 -> 1
+2026-12-18 17:57:26 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +3min
+2026-12-18 18:00:37 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +3min
+2026-12-18 18:05:49 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +3min
+2026-12-18 18:12:38 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +2min
+2026-12-18 18:17:56 INFO com.railops.service.DepartureBoardService - DELAY ICE 849 +1min
+2026-12-18 18:20:35 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +10min
+2026-12-18 18:20:35 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 597 to München Hbf: approx. 10 min late
+2026-12-18 18:24:06 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +6min
+2026-12-18 18:27:00 INFO com.railops.service.DepartureBoardService - DELAY RE 7 +1min
+2026-12-18 18:33:04 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +1min
+2026-12-18 18:39:09 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +1min
+2026-12-18 18:43:30 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +2min
+2026-12-18 18:45:27 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 18:49:15 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +5min
+2026-12-18 18:54:14 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +3min
+2026-12-18 18:58:25 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 19:00:20 INFO com.railops.service.DepartureBoardService - DELAY ICE 1511 +3min
+2026-12-18 19:02:23 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +3min
+2026-12-18 19:06:01 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T1, retrying
+2026-12-18 19:11:03 INFO com.railops.service.DepartureBoardService - DELAY EC 175 +4min
+2026-12-18 19:14:48 INFO com.railops.service.DepartureBoardService - DELAY RE 7 +1min
+2026-12-18 19:19:18 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +3min
+2026-12-18 19:23:30 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +17min
+2026-12-18 19:23:30 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1007 to München Hbf: approx. 17 min late
+2026-12-18 19:26:41 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +6min
+2026-12-18 19:30:46 INFO com.railops.service.DepartureBoardService - DELAY ICE 371 +6min
+2026-12-18 19:34:00 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE RE 5 -> 9
+2026-12-18 19:37:32 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +17min
+2026-12-18 19:37:32 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT RE 5 to Rostock Hbf: approx. 17 min late
+2026-12-18 19:43:56 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 19:46:55 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +4min
+2026-12-18 19:51:12 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE RE 7 -> 16
+2026-12-18 19:53:19 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 19:56:54 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T2, retrying
+2026-12-18 20:00:41 SEVERE com.railops.repository.JdbcDepartureRepository - DataAccessException: update failed: Connection is broken
+2026-12-18 20:06:46 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +9min
+2026-12-18 20:09:52 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +4min
+2026-12-18 20:15:30 INFO com.railops.service.DepartureBoardService - DELAY ICE 371 +15min
+2026-12-18 20:15:30 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 371 to Hamburg Hbf: approx. 15 min late
+2026-12-18 20:17:06 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +1min
+2026-12-18 20:22:21 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 20:24:49 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +6min
+2026-12-18 20:31:34 INFO com.railops.service.DepartureBoardService - DELAY EC 175 +10min
+2026-12-18 20:31:34 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT EC 175 to Dresden Hbf: approx. 10 min late
+2026-12-18 20:33:36 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE ICE 1511 -> 9
+2026-12-18 20:39:26 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +2min
+2026-12-18 20:44:10 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +1min
+2026-12-18 20:50:06 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +2min
+2026-12-18 20:53:11 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +11min
+2026-12-18 20:53:11 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 597 to München Hbf: approx. 11 min late
+2026-12-18 20:59:45 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +1min
+2026-12-18 21:02:43 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T1, retrying
+2026-12-18 21:06:13 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +6min
+2026-12-18 21:12:11 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +5min
+2026-12-18 21:14:42 INFO com.railops.service.DepartureBoardService - DELAY ICE 1511 +10min
+2026-12-18 21:14:42 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1511 to Frankfurt (Main) Hbf: approx. 10 min late
+2026-12-18 21:15:45 INFO com.railops.service.DepartureBoardService - DELAY RE 1 +6min
+2026-12-18 21:18:36 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +1min
+2026-12-18 21:21:46 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +17min
+2026-12-18 21:21:46 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT RE 5 to Rostock Hbf: approx. 17 min late
+2026-12-18 21:22:51 WARNING com.railops.legacy.LegacySignalSystem - Interlocking timeout on track T3, retrying
+2026-12-18 21:25:25 WARNING com.railops.service.DepartureBoardService - CANCEL ICE 1007
+2026-12-18 21:25:25 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1007 to München Hbf is cancelled
+2026-12-18 21:26:41 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE RE 1 -> 3
+2026-12-18 21:31:09 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +5min
+2026-12-18 21:37:36 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +3min
+2026-12-18 21:40:54 INFO com.railops.service.DepartureBoardService - DELAY ICE 1511 +2min
+2026-12-18 21:42:20 INFO com.railops.service.DepartureBoardService - DELAY RE 1 +3min
+2026-12-18 21:46:53 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +11min
+2026-12-18 21:46:53 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT RE 5 to Rostock Hbf: approx. 11 min late
+2026-12-18 21:53:22 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +1min
+2026-12-18 21:54:25 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +1min
+2026-12-18 21:56:11 INFO com.railops.service.DepartureBoardService - DELAY RE 7 +4min
+2026-12-18 21:58:34 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +1min
+2026-12-18 22:02:57 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +3min
+2026-12-18 22:08:15 INFO com.railops.service.DepartureBoardService - DELAY IC 2241 +1min
+2026-12-18 22:10:42 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 22:15:53 INFO com.railops.legacy.PlatformChangeService - PLATFORM_CHANGE RE 5 -> 7
+2026-12-18 22:19:27 INFO com.railops.service.DepartureBoardService - DELAY ICE 371 +25min
+2026-12-18 22:19:27 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 371 to Hamburg Hbf: approx. 25 min late
+2026-12-18 22:24:34 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +7min
+2026-12-18 22:26:18 INFO com.railops.ui.DepartureBoardController - Board refreshed
+2026-12-18 22:28:40 WARNING com.railops.service.DepartureBoardService - CANCEL S 7
+2026-12-18 22:28:40 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT S 7 to Potsdam Hbf is cancelled
+2026-12-18 22:34:57 INFO com.railops.service.DepartureBoardService - DELAY S 7 +12min
+2026-12-18 22:34:57 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT S 7 to Potsdam Hbf: approx. 12 min late
+2026-12-18 22:37:30 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +19min
+2026-12-18 22:37:30 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1007 to München Hbf: approx. 19 min late
+2026-12-18 22:39:50 INFO com.railops.service.DepartureBoardService - DELAY ICE 597 +1min
+2026-12-18 22:42:28 INFO com.railops.service.DepartureBoardService - DELAY RE 1 +9min
+2026-12-18 22:43:47 WARNING com.railops.service.DepartureBoardService - CANCEL IC 2241
+2026-12-18 22:43:47 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT IC 2241 to Köln Hbf is cancelled
+2026-12-18 22:48:06 INFO com.railops.service.DepartureBoardService - DELAY RE 1 +6min
+2026-12-18 22:51:42 WARNING com.railops.service.DepartureBoardService - CANCEL ICE 1511
+2026-12-18 22:51:42 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1511 to Frankfurt (Main) Hbf is cancelled
+2026-12-18 22:54:49 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +4min
+2026-12-18 22:59:33 INFO com.railops.service.DepartureBoardService - DELAY ICE 1007 +29min
+2026-12-18 22:59:33 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT ICE 1007 to München Hbf: approx. 29 min late
+2026-12-18 23:04:31 INFO com.railops.service.DepartureBoardService - DELAY RE 5 +10min
+2026-12-18 23:04:31 INFO com.railops.service.LoggingNotificationGateway - ANNOUNCEMENT RE 5 to Rostock Hbf: approx. 10 min late

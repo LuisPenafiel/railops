@@ -1,0 +1,42 @@
+.root-pane {
+    -fx-font-family: "DejaVu Sans", "Segoe UI", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #eef1f5;
+}
+
+.header {
+    -fx-background-color: #0a2a6b;
+    -fx-padding: 12 18;
+}
+.header .title { -fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold; }
+.header .clock { -fx-text-fill: #ffd84d; -fx-font-size: 16px; -fx-font-family: "DejaVu Sans Mono", monospace; }
+
+.board {
+    -fx-background-color: #0d3a8c;
+    -fx-control-inner-background: #0d3a8c;
+    -fx-control-inner-background-alt: #0f4199;
+    -fx-table-cell-border-color: transparent;
+    -fx-font-family: "DejaVu Sans Mono", monospace;
+    -fx-font-size: 14px;
+}
+.board .column-header, .board .column-header-background, .board .filler {
+    -fx-background-color: #082459;
+}
+.board .column-header .label { -fx-text-fill: #c9d6f2; -fx-font-weight: bold; }
+.board .table-row-cell .table-cell { -fx-text-fill: white; }
+.board .table-row-cell.delayed .table-cell { -fx-text-fill: #ffb347; }
+.board .table-row-cell.cancelled .table-cell { -fx-text-fill: #ff6b6b; }
+.board .table-row-cell.cancelled .table-cell .text { -fx-strikethrough: true; }
+.board .table-row-cell:selected { -fx-background-color: #2f6fe0; }
+
+.side { -fx-padding: 14; -fx-background-color: white; }
+.section { -fx-font-weight: bold; -fx-font-size: 14px; -fx-text-fill: #0a2a6b; }
+.kpi { -fx-font-weight: bold; -fx-font-size: 15px; }
+.danger { -fx-base: #d9534f; }
+.conflicts { -fx-font-size: 12px; }
+
+.status-bar {
+    -fx-padding: 6 12;
+    -fx-background-color: #dde3ec;
+    -fx-text-fill: #333;
+}
